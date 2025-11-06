@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Caderno de Estudo</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="app-header" role="banner">
+        <h1>Caderno de Estudo</h1>
+        <div class="actions">
+            <input id="search-input" type="search" placeholder="Buscar matéria ou texto..." aria-label="Buscar">
+            <button id="add-subject-btn" type="button" aria-label="Adicionar matéria">+ Matéria</button>
+            <button id="export-btn" type="button" aria-label="Exportar caderno">Exportar</button>
+            <button id="import-btn" type="button" aria-label="Importar caderno">Importar</button>
+            <input id="import-file" type="file" accept="application/json" style="display:none" aria-hidden="true">
+        </div>
+    </header>
+
+    <main class="app-main" role="main">
+        <aside class="subjects" aria-label="Lista de matérias">
+            <ul id="subjects-list"></ul>
+        </aside>
+        <section class="notes" aria-label="Anotações">
+            <div class="subject-header">
+                <input id="subject-name" type="text" placeholder="Nome da matéria" aria-label="Nome da matéria">
+                <button id="delete-subject-btn" type="button" class="danger" aria-label="Excluir matéria">Excluir</button>
+            </div>
+            <div class="editor-toolbar" role="toolbar" aria-label="Ferramentas de edição">
+                <button type="button" id="tb-bold" title="Negrito (Ctrl+B)"><strong>B</strong></button>
+                <button type="button" id="tb-italic" title="Itálico (Ctrl+I)"><em>I</em></button>
+                <button type="button" id="tb-ul" title="Lista">• Lista</button>
+                <button type="button" id="tb-check" title="Checklist">☑ Checklist</button>
+                <button type="button" id="print-btn" title="Imprimir/PDF">Imprimir</button>
+            </div>
+            <textarea id="notes-area" placeholder="Escreva suas anotações aqui..."></textarea>
+        </section>
+    </main>
+
+    <footer class="app-footer" role="contentinfo">
+        <small>Dados salvos automaticamente neste navegador.</small>
+    </footer>
+
+    <script src="app.js"></script>
+    <noscript>
+        É necessário habilitar JavaScript para usar este caderno.
+    </noscript>
+    </body>
+    </html>
+
+
